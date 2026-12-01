@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* Mermaid diagram styles */
+.mermaid-diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.mermaid-diagram .node rect,
+.mermaid-diagram .node circle,
+.mermaid-diagram .node ellipse,
+.mermaid-diagram .node polygon {
+  fill: #f0f9ff;
+  stroke: #0ea5e9;
+  stroke-width: 2px;
+}
+
+.mermaid-diagram .edgePath .path {
+  stroke: #64748b;
+  stroke-width: 2px;
+}
+
+.mermaid-diagram .arrowheadPath {
+  fill: #64748b;
+}
+
+.mermaid-diagram .edgeLabel {
+  background-color: white;
+  border-radius: 4px;
+  padding: 2px 4px;
+  font-size: 12px;
+}
+
+.mermaid-diagram .cluster rect {
+  fill: #f8fafc;
+  stroke: #cbd5e1;
+  stroke-width: 1px;
+  rx: 4px;
+}
+
+.mermaid-diagram .cluster text {
+  font-weight: bold;
+  fill: #374151;
+}
+
+/* Search highlight styles */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+mark {
+  background-color: #fef08a;
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+
+/* Search result animations */
+.search-result-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.search-result-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms, transform 300ms;
+}
